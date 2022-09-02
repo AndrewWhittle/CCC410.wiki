@@ -1,0 +1,2 @@
+# HAM Radio
+I hope to do research on HAM radio in order to understand its functionality and teach others. By the end of the year I'd like to be able to carry out a campus-wide fox hunt and get others interested in HAM radio
